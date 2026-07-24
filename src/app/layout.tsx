@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
 import { Ticker } from '@/components/ui/ticker';
 
 const geistSans = Geist({
@@ -32,12 +33,12 @@ export default function RootLayout({
         <nav className="sticky top-0 z-50 border-b border-[#1a1a1a] bg-[#050505]">
           <div className="container-main flex h-10 items-center justify-between">
             <div className="flex items-center gap-6">
-              <a href="/" className="text-sm font-bold text-[#2979ff] tracking-wide">EXPATMAP</a>
+              <Link href="/" className="text-sm font-bold text-[#2979ff] tracking-wide">EXPATMAP</Link>
               <div className="flex items-center gap-4 text-xs text-[#ccc]">
-                <a href="/" className="hover:text-[#ddd] transition-colors">Accueil</a>
-                <a href="/compare" className="hover:text-[#ddd] transition-colors">Comparer</a>
-                <a href="/engineering" className="hover:text-[#ddd] transition-colors">Ingénierie</a>
-                <a href="/ranking" className="hover:text-[#ddd] transition-colors">Classement</a>
+                <Link href="/" className="hover:text-[#ddd] transition-colors">Accueil</Link>
+                <Link href="/compare" className="hover:text-[#ddd] transition-colors">Comparer</Link>
+                <Link href="/engineering" className="hover:text-[#ddd] transition-colors">Ingénierie</Link>
+                <Link href="/ranking" className="hover:text-[#ddd] transition-colors">Classement</Link>
               </div>
             </div>
             <div className="text-xs text-[#888] font-mono">
